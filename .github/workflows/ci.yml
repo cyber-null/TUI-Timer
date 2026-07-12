@@ -27,4 +27,4 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run main.py
-        run: pytest test.py
+        run: pytest ./tests/test.py
